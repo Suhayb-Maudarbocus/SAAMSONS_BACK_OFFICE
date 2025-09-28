@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saams\\source\\repos\\SAAMSONSEXCEL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47BEA044-C7B4-4D28-91B1-05E8FA2E3006}|SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj|c:\\users\\saams\\source\\repos\\saamsonsexcel\\saamsonsexcel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47BEA044-C7B4-4D28-91B1-05E8FA2E3006}|SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj|solutionrelative:saamsonsexcel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47BEA044-C7B4-4D28-91B1-05E8FA2E3006}|SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj|c:\\users\\saams\\source\\repos\\saamsonsexcel\\saamsonsexcel\\saamsonsexcel.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{47BEA044-C7B4-4D28-91B1-05E8FA2E3006}|SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj|solutionrelative:saamsonsexcel\\saamsonsexcel.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SAAMSONSEXCEL",
+              "DocumentMoniker": "C:\\Users\\saams\\source\\repos\\SAAMSONSEXCEL\\SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj",
+              "RelativeDocumentMoniker": "SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj",
+              "ToolTip": "C:\\Users\\saams\\source\\repos\\SAAMSONSEXCEL\\SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj",
+              "RelativeToolTip": "SAAMSONSEXCEL\\SAAMSONSEXCEL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-26T17:10:32.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saams\\source\\repos\\SAAMSONSEXCEL\\SAAMSONSEXCEL\\Program.cs",
+              "RelativeDocumentMoniker": "SAAMSONSEXCEL\\Program.cs",
+              "ToolTip": "C:\\Users\\saams\\source\\repos\\SAAMSONSEXCEL\\SAAMSONSEXCEL\\Program.cs",
+              "RelativeToolTip": "SAAMSONSEXCEL\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:03:05.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
